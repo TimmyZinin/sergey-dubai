@@ -1,0 +1,8 @@
+node_modules/
+shots/
+*.log
+quick-test.mjs
+play_client.mjs
+package-lock.json
+test-actions.json
+.DS_Store
